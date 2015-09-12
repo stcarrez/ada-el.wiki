@@ -57,7 +57,7 @@ provided:
 
 The `To_`_type_ function will try to convert the value to the target type.
 
-(See [el-objects.ads](../blob/master/src/el-objects.ads))
+(See [el-objects.ads](../blob/master/src/el-objects.ads) and [util-beans-objects.ads](../../ada-util/blob/master/src/util-beans-objects.ads)) 
 
 ## EL.Beans
 
@@ -81,7 +81,7 @@ The `Bean` interface redefines the `Readonly_Bean` to define the `Set_Value` pro
 This interface should be implemented when the expression evaluator has to modify
 a value.
 
-(See [util-beans.ads](../../ada-util/blob/master/src/util-beans.ads))
+(See [util-beans-basic.ads](../../ada-util/blob/master/src/util-beans-basic.ads))
 
 ## EL.Contexts
 
@@ -104,7 +104,7 @@ The resolver will resolve the variable to obtain the value from the property nam
 The `EL.Contexts` package defines the `ELResolver` and `ELContext` interfaces.
 The `EL.Contexts.Default` package provides default implementation of these interfaces.
 
-(See [el-context.ads](../blob/master/src/el-context.ads))
+(See [el-contexts.ads](../blob/master/src/el-contexts.ads))
 
 ## EL.Functions
 

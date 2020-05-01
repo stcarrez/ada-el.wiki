@@ -6,6 +6,18 @@ The syntax is defined by [JSR 245](http://jcp.org/en/jsr/summary?id=245).
 The library abstractions are close to the `javax.el` classes.
 
 ## NEWS
+Version 1.8.0   -
+  - New Expand procedure to expand the properties in place
+
+Version 1.7.0   - Dec 2019
+  - Refactor to follow the Ada Debian policy, rename GNAT project into elada
+
+Version 1.6.1   - Jul 2018
+  - Fix minor compilation warnings and build with Ada 2012
+
+Version 1.6.0   - Dec 2015
+  - Added support for thread local EL context
+  - Improvement of configure and installation process with gprinstall (if available)
 
 ### Version 1.5.1   - Jul 2014
   * The release is available at http://download.vacs.fr/ada-el/ada-el-1.5.1.tar.gz
